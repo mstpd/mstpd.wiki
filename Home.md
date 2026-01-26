@@ -28,7 +28,7 @@ The daemon depends on the bridge Linux kernel code to gather basic info about br
 
 MSTP standard (802.1Q-2005) requires from the bridge to be heavily interconnected with the VLANs infrastructure, namely:
 
-+ Support several (2 .. 65) independent FIDs (Forwarding Information Databases). Each VLAN belongs to the one of FIDs, and learning of the MAC addresses is done independently in the each FID (independent learning as opposed to shared learning in the current Linux bridges);
++ Support several (2 .. 4094) independent FIDs (Forwarding Information Databases). Each VLAN belongs to the one of FIDs, and learning of the MAC addresses is done independently in the each FID (independent learning as opposed to shared learning in the current Linux bridges);
 + Support several (2 .. 65) Multiple Spanning Tree Instances. Each FID belongs to the one of MSTIs;
 + Support per-MSTI port states (Discarding / Learning / Forwarding) so that each bridge port can have different states for different MSTIs.
 
